@@ -34,6 +34,7 @@
 
 ## 目录结构
 
+```
 fullstack-learning-log/
 ├── README.md                  ← 本文件：总目录 + 进度看板
 ├── 01-基础设施/
@@ -86,6 +87,7 @@ fullstack-learning-log/
     ├── 9.2-算法刷题记录.md
     ├── 9.3-项目话术.md
     └── 9.4-简历.md
+```
 
 ## 学习进度看板
 
