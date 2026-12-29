@@ -152,17 +152,10 @@ fullstack-learning-log/
 - 阶段性节点（如项目上线）打 tag：`git tag v1.0-project-online`
 - 踩坑记录随手记，周末统一整理归档，避免遗忘
 
-## 阶段一完成标记
-
-- [x] VMware 创建虚拟机（150GB 单文件 / 24GB / 2×4 核 / NAT）
-- [x] Ubuntu Server 26.04 LTS 安装（LVM / OpenSSH / 无加密）
-- [x] 系统更新（apt update && upgrade）
-- [x] 静态 IP 配置（netplan → 192.168.155.131）
-- [x] SSH 远程连接成功（Windows → 虚拟机）
-
 ## 关联项目
 
 | 仓库 | 说明 | 链接 |
 |---|---|---|
 | fullstack-learning-log | 本仓库 · 学习档案 | 当前仓库 |
 | minimall | 简历主项目 · 仿早期淘宝电商系统 | [Donistry/minimall](https://github.com/Donistry/minimall) |
+
