@@ -95,10 +95,10 @@ fullstack-learning-log/
 | ---- | --------------------------------- | -------- |
 | 01   | 基础设施（虚拟机 → Ubuntu → SSH） | ✅ 已完成 |
 | 02   | 开发环境（Git/Docker/JDK/Node）   | ✅ 已完成 |
-| 03   | 数据库（MySQL/Redis/PG）          | ⬜ 未开始 |
-| 04   | 后端开发（Java/Spring）           | ⬜ 未开始 |
-| 05   | 前端开发（Vue3）                  | ⬜ 未开始 |
-| 06   | 全栈项目                          | ⬜ 未开始 |
+| 03   | 数据库（MySQL/Redis/PG）          | ✅ 已完成 |
+| 04   | 后端开发（Java/Spring）           | ✅ 已完成 |
+| 05   | 前端开发（Vue3）                  | ✅ 已完成 |
+| 06   | 全栈项目                          | 🔄 进行中 |
 | 07   | 部署与运维                        | ⬜ 未开始 |
 | 08   | 加分项（AI/双机实验）             | ⬜ 未开始 |
 | 09   | 求职准备                          | ⬜ 未开始 |
@@ -160,4 +160,9 @@ fullstack-learning-log/
 - [x] 静态 IP 配置（netplan → 192.168.155.131）
 - [x] SSH 远程连接成功（Windows → 虚拟机）
 
+## 关联项目
 
+| 仓库 | 说明 | 链接 |
+|---|---|---|
+| fullstack-learning-log | 本仓库 · 学习档案 | 当前仓库 |
+| minimall | 简历主项目 · 仿早期淘宝电商系统 | [Donistry/minimall](https://github.com/Donistry/minimall) |
